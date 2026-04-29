@@ -10,7 +10,10 @@ export class ProducerController {
 
     @Get('send')
     sendMessage(){
-        this.producerService.send()
-        return 'Message Send'
+        const user  =  this.producerService.send()
+        return {
+            message:"add User succuss",
+            data:user
+        }
     }
 }
