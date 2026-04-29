@@ -11,9 +11,15 @@ export class ProducerService {
 
 
     send() {
-        return this.client.emit('user.created', {
+
+        const user ={
             id: '898',
             email: 'test@test.com'
-        })
+        }
+
+        this.client.emit('user.created',user)
+
+
+        return user
     }
 }
